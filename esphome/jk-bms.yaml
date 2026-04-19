@@ -1,0 +1,164 @@
+# jk-bms.yaml — Production firmware (syssi/esphome-jk-bms via BLE)
+# Board  : Wemos D1 Mini ESP32
+# Battery: 14S NMC (Battery #2, lion_charger .217 servo)
+# BLE MAC: set jk_bms_mac in secrets.yaml after running jk-bms-scan.yaml
+substitutions:
+  name: jk-bms
+  friendly_name: JK BMS
+  bms_mac: !secret jk_bms_mac
+
+esphome:
+  name: ${name}
+  friendly_name: ${friendly_name}
+  project:
+    name: "syssi.esphome-jk-bms"
+    version: "2.0.0"
+
+esp32:
+  board: wemos_d1_mini32
+  framework:
+    type: arduino
+
+external_components:
+  - source: github://syssi/esphome-jk-bms@main
+    refresh: 0s
+
+logger:
+  level: INFO
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  manual_ip:
+    static_ip: 192.168.50.52
+    gateway: 192.168.50.1
+    subnet: 255.255.255.0
+  ap:
+    ssid: "jk-bms Fallback Hotspot"
+    password: "CHANGE_ME_FALLBACK_AP_PASSWORD"
+
+captive_portal:
+
+ota:
+  platform: esphome
+  password: !secret ota_password
+
+api:
+  encryption:
+    key: !secret api_key
+
+mqtt:
+  broker: !secret mqtt_host
+  username: !secret mqtt_user
+  password: !secret mqtt_password
+  topic_prefix: jk-bms
+
+esp32_ble_tracker:
+  scan_parameters:
+    active: true
+    interval: 320ms
+    window: 290ms
+
+ble_client:
+  - mac_address: ${bms_mac}
+    id: client0
+
+jk_bms_ble:
+  - ble_client_id: client0
+    id: bms0
+    update_interval: 5s
+
+binary_sensor:
+  - platform: jk_bms_ble
+    jk_bms_ble_id: bms0
+    charging:
+      name: "Charging"
+    discharging:
+      name: "Discharging"
+    balancing:
+      name: "Balancing"
+    online_status:
+      name: "Online Status"
+      device_class: connectivity
+
+sensor:
+  - platform: jk_bms_ble
+    jk_bms_ble_id: bms0
+    total_voltage:
+      name: "Total Voltage"
+    current:
+      name: "Current"
+    power:
+      name: "Power"
+    charging_power:
+      name: "Charging Power"
+    discharging_power:
+      name: "Discharging Power"
+    capacity_remaining:
+      name: "Capacity Remaining"
+    capacity_remaining_derived:
+      name: "State of Charge"
+    temperature_sensor_1:
+      name: "Temperature Sensor 1"
+    temperature_sensor_2:
+      name: "Temperature Sensor 2"
+    power_tube_temperature:
+      name: "Power Tube Temperature"
+    delta_cell_voltage:
+      name: "Delta Cell Voltage"
+    average_cell_voltage:
+      name: "Average Cell Voltage"
+    min_cell_voltage:
+      name: "Min Cell Voltage"
+    max_cell_voltage:
+      name: "Max Cell Voltage"
+    total_battery_capacity_setting:
+      name: "Total Battery Capacity"
+    charging_cycles:
+      name: "Charging Cycles"
+    total_charging_cycle_capacity:
+      name: "Total Charging Cycle Capacity"
+    errors_bitmask:
+      name: "Errors Bitmask"
+    cell_voltage_1:
+      name: "Cell Voltage 1"
+    cell_voltage_2:
+      name: "Cell Voltage 2"
+    cell_voltage_3:
+      name: "Cell Voltage 3"
+    cell_voltage_4:
+      name: "Cell Voltage 4"
+    cell_voltage_5:
+      name: "Cell Voltage 5"
+    cell_voltage_6:
+      name: "Cell Voltage 6"
+    cell_voltage_7:
+      name: "Cell Voltage 7"
+    cell_voltage_8:
+      name: "Cell Voltage 8"
+    cell_voltage_9:
+      name: "Cell Voltage 9"
+    cell_voltage_10:
+      name: "Cell Voltage 10"
+    cell_voltage_11:
+      name: "Cell Voltage 11"
+    cell_voltage_12:
+      name: "Cell Voltage 12"
+    cell_voltage_13:
+      name: "Cell Voltage 13"
+    cell_voltage_14:
+      name: "Cell Voltage 14"
+    discharging_overcurrent_delay:
+      name: "Discharging Overcurrent Delay"
+
+text_sensor:
+  - platform: jk_bms_ble
+    jk_bms_ble_id: bms0
+    errors:
+      name: "Errors"
+    total_runtime_formatted:
+      name: "Total Runtime"
+
+  - platform: wifi_info
+    ip_address:
+      name: "IP Address"

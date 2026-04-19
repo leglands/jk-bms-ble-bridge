@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+echo "[PII] scanning staged files..."
+python3 scripts/pii_guard.py

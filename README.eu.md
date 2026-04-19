@@ -1,0 +1,26 @@
+# EU language summary
+
+- **Bulgarian**: Това хранилище описва ESP32 мост JK BMS BLE към Wi-Fi и MQTT, с Arduino код и ESPHome примери.
+- **Croatian**: Ovaj repozitorij opisuje ESP32 most JK BMS BLE prema Wi-Fi i MQTT-u, s Arduino kodom i ESPHome primjerima.
+- **Czech**: Tento repozitář popisuje most ESP32 JK BMS BLE do Wi-Fi a MQTT, s Arduino kódem a ukázkami ESPHome.
+- **Danish**: Dette repository beskriver en ESP32-bro fra JK BMS BLE til Wi-Fi og MQTT med Arduino-kode og ESPHome-eksempler.
+- **Dutch**: Deze repository beschrijft een ESP32-bridge van JK BMS BLE naar Wi-Fi en MQTT, met Arduino-code en ESPHome-voorbeelden.
+- **English**: This repository explains an ESP32 bridge from JK BMS BLE to Wi-Fi and MQTT, with Arduino code and ESPHome examples.
+- **Estonian**: See hoidla selgitab ESP32 silda JK BMS BLE-st Wi-Fi ja MQTT-ni koos Arduino koodi ja ESPHome näidetega.
+- **Finnish**: Tämä repositorio kuvaa ESP32-siltaa JK BMS BLE:stä Wi-Fiin ja MQTT:hen, mukana Arduino-koodi ja ESPHome-esimerkit.
+- **French**: Ce dépôt explique un pont ESP32 entre JK BMS BLE et Wi-Fi / MQTT, avec code Arduino et exemples ESPHome.
+- **German**: Dieses Repository beschreibt eine ESP32-Brücke von JK BMS BLE zu Wi-Fi und MQTT mit Arduino-Code und ESPHome-Beispielen.
+- **Greek**: Αυτό το αποθετήριο περιγράφει γέφυρα ESP32 από JK BMS BLE προς Wi-Fi και MQTT, με κώδικα Arduino και παραδείγματα ESPHome.
+- **Hungarian**: Ez a tároló egy ESP32 hidat mutat be JK BMS BLE és Wi-Fi / MQTT között, Arduino kóddal és ESPHome példákkal.
+- **Irish**: Míníonn an stór seo droichead ESP32 ó JK BMS BLE go Wi-Fi agus MQTT, le cód Arduino agus samplaí ESPHome.
+- **Italian**: Questo repository spiega un bridge ESP32 da JK BMS BLE verso Wi-Fi e MQTT, con codice Arduino ed esempi ESPHome.
+- **Latvian**: Šis repozitorijs apraksta ESP32 tiltu no JK BMS BLE uz Wi‑Fi un MQTT ar Arduino kodu un ESPHome piemēriem.
+- **Lithuanian**: Ši saugykla aprašo ESP32 tiltą iš JK BMS BLE į Wi‑Fi ir MQTT su Arduino kodu ir ESPHome pavyzdžiais.
+- **Maltese**: Dan ir-repo jispjega bridge ESP32 minn JK BMS BLE għal Wi‑Fi u MQTT, b'kodiċi Arduino u eżempji ESPHome.
+- **Polish**: To repozytorium opisuje most ESP32 z JK BMS BLE do Wi‑Fi i MQTT, z kodem Arduino oraz przykładami ESPHome.
+- **Portuguese**: Este repositório explica uma bridge ESP32 de JK BMS BLE para Wi‑Fi e MQTT, com código Arduino e exemplos ESPHome.
+- **Romanian**: Acest depozit descrie o punte ESP32 de la JK BMS BLE către Wi‑Fi și MQTT, cu cod Arduino și exemple ESPHome.
+- **Slovak**: Tento repozitár vysvetľuje most ESP32 z JK BMS BLE do Wi‑Fi a MQTT, s Arduino kódom a príkladmi ESPHome.
+- **Slovenian**: Ta repozitorij opisuje most ESP32 iz JK BMS BLE v Wi‑Fi in MQTT z Arduino kodo ter primeri ESPHome.
+- **Spanish**: Este repositorio explica un puente ESP32 desde JK BMS BLE hacia Wi‑Fi y MQTT, con código Arduino y ejemplos ESPHome.
+- **Swedish**: Detta repo beskriver en ESP32-brygga från JK BMS BLE till Wi‑Fi och MQTT med Arduino-kod och ESPHome-exempel.
